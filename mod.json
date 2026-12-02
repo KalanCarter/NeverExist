@@ -1,0 +1,11 @@
+{
+  "geode": "6.0.0",
+  "gd": {"win": "2.2091"},
+  "id": "neverexist.smart-template",
+  "name": "NeverExist",
+  "version": "v1.0.0",
+  "developer": "Lowkal",
+  "links": { "source": "https://github.com/KalanCarter/NeverExist" },
+  "resources": { "files": ["resources/*.png"] },
+  "description": "Adds MustExist, NeverExist, and MaybeExist rules to Smart Templates in the Geometry Dash editor."
+}
